@@ -10,19 +10,17 @@ const data = JSON.parse(fs.readFileSync(path.join(here, 'projects.json'), 'utf8'
 const outFile = path.join(here, '..', 'index.html');
 
 const CATS = {
-    'VR & Simulations': { slug: 'vr', label: 'VR & Sim' },
-    'Augmented Reality': { slug: 'ar', label: 'AR' },
-    'Mobile Games': { slug: 'mobile', label: 'Mobile' },
-    '2D Games': { slug: '2d', label: '2D' },
-    'AI': { slug: 'ai', label: 'AI' },
-    'PC Games': { slug: 'pc', label: 'PC' },
-    'Web-Based Games': { slug: 'web', label: 'Web' },
+    'Data & Simulation': { slug: 'data-sim', label: 'Data & Sim' },
+    'Spatial & VR': { slug: 'vr', label: 'Spatial & VR' },
+    'AR & Tracking': { slug: 'ar', label: 'AR & Tracking' },
+    'Interactive & Play': { slug: 'interactive', label: 'Interactive & Play' },
+    'AI & Experiments': { slug: 'ai', label: 'AI & Experiments' },
 };
 
 const FEATURED = [
-    'projects/project-hologram-scanner-3d-radar-suite.html',
     'projects/project-ajax-hackathon-vr-sports-tracking.html',
     'projects/project-cassini-hackathon-space-for-water.html',
+    'projects/project-hologram-scanner-3d-radar-suite.html',
 ];
 
 const esc = s => String(s)

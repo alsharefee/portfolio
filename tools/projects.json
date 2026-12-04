@@ -1,8 +1,46 @@
 [
   {
-    "category": "VR & Simulations",
-    "icon": "fas fa-vr-cardboard",
+    "category": "Data & Simulation",
+    "icon": "fas fa-cube",
     "items": [
+      {
+        "href": "projects/project-ajax-hackathon-vr-sports-tracking.html",
+        "media": {
+          "type": "img",
+          "src": "Assets/ProjectsPosters/AjaxHackathonWinner.webp"
+        },
+        "alt": "AFC Ajax Hackathon — Real-Time 3D Tracking & VR Simulation",
+        "title": "AFC Ajax Hackathon — Real-Time 3D Tracking & VR Simulation",
+        "year": "2026",
+        "role": "Creative Technologist · Real-Time VR Telemetry",
+        "desc": "1st Place Rockstars Impact Award winner (~200 developers, 24 teams at Johan Cruyff ArenA). Real-time 3D sports telemetry and first-person VR match simulation engine in Unity ingesting Ajax's 21-point skeletal tracking data.",
+        "tags": [
+          "Unity (C#)",
+          "VR",
+          "Simulation",
+          "Sports-Tech",
+          "Hackathon"
+        ],
+        "latest": true
+      },
+      {
+        "href": "projects/project-cassini-hackathon-space-for-water.html",
+        "media": {
+          "type": "video",
+          "src": "Assets/ProjectsAssets/SataliteVisulaisation/Satatlite_Data_Thumbnail.mp4",
+          "poster": "Assets/ProjectsPosters/Satatlite_Data_Thumbnail.webp"
+        },
+        "title": "WaterSim - Satellite Data Visualization",
+        "year": "2026",
+        "role": "Creative Technologist · Spatial Data Visualization",
+        "desc": "Joined the 11th CASSINI Hackathon. Created a VR/Unity simulation for satellite data visualization of water floods and pollution in Den Haag.",
+        "tags": [
+          "Unity (C#)",
+          "Simulation",
+          "Hackathon"
+        ],
+        "latest": false
+      },
       {
         "href": "projects/project-hologram-scanner-3d-radar-suite.html",
         "media": {
@@ -13,6 +51,7 @@
         "alt": "Hologram Scanner & 3D Radar Suite: LiDAR, Pulse Scanner & Holo-Twin",
         "title": "Hologram Scanner & 3D Radar Suite: LiDAR, Pulse Scanner & Holo-Twin",
         "year": "2026",
+        "role": "Creative Technologist · UE5 C++ Spatial UI",
         "desc": "AAA in-world holographic radars, LiDAR scanners & vehicle holo-twins for Unreal Engine 5. Built for sci-fi cockpits, mech combat, space simulators, and open-world games.",
         "tags": [
           "Unreal Engine",
@@ -25,24 +64,68 @@
         "latest": true
       },
       {
-        "href": "projects/project-ajax-hackathon-vr-sports-tracking.html",
+        "href": "projects/project-pwc-vr-game-mode.html",
         "media": {
-          "type": "img",
-          "src": "Assets/ProjectsPosters/AjaxHackathonWinner.webp"
+          "type": "video",
+          "src": "Assets/ProjectsThumbnails/Homaysa5_4-UnrealEditor2025-07-1319-48-35-ezgif.com-optimize.mp4",
+          "poster": "Assets/ProjectsPosters/Homaysa5_4-UnrealEditor2025-07-1319-48-35-ezgif.com-optimize.webp"
         },
-        "alt": "AFC Ajax Hackathon — Real-Time 3D Tracking & VR Simulation",
-        "title": "AFC Ajax Hackathon — Real-Time 3D Tracking & VR Simulation",
-        "year": "2026",
-        "desc": "1st Place Rockstars Impact Award winner (~200 developers, 24 teams at Johan Cruyff ArenA). Real-time 3D sports telemetry and first-person VR match simulation engine in Unity ingesting Ajax's 21-point skeletal tracking data.",
+        "alt": "PWC VR Game mode",
+        "title": "PWC VR Game mode",
+        "year": "2025",
+        "desc": "VR personal watercraft (jet-ski) simulation game mode in Unreal Engine 5 featuring water buoyancy physics and first-person handlebars locomotion.",
+        "tags": [
+          "Unreal Engine",
+          "Simulation",
+          "VR"
+        ],
+        "latest": false
+      },
+      {
+        "href": "projects/project-vr-spaceship-simulation.html",
+        "media": {
+          "type": "video",
+          "src": "Assets/ProjectsThumbnails/NewSpaceshipSimulationMode-ezgif.com-gif-maker.mp4",
+          "poster": "Assets/ProjectsPosters/NewSpaceshipSimulationMode-ezgif.com-gif-maker.webp"
+        },
+        "title": "VR Spaceship Simulation",
+        "year": "2023",
+        "desc": "VR spaceship simulation game mode where users can pilot a spaceship in a zero-gravity experience. Built as a multiplayer VR game mode for Homaysa.",
         "tags": [
           "Unity (C#)",
           "VR",
+          "Voice Chat",
           "Simulation",
-          "Sports-Tech",
-          "Hackathon"
+          "Sci-Fi",
+          "Multiplayer"
         ],
-        "latest": true
+        "latest": false
       },
+      {
+        "href": "projects/project-unity-dots-ecs-city.html",
+        "media": {
+          "type": "video",
+          "src": "Assets/ProjectsThumbnails/Day And Night In Revolt.mp4",
+          "poster": "Assets/ProjectsPosters/Day And Night In Revolt.webp"
+        },
+        "title": "Unity DOTS/ECS City",
+        "year": "2020",
+        "desc": "An experimental Real-Time Strategy (RTS) prototype developed in 2020 to explore Unity's Data-Oriented Technology Stack (DOTS) and Entity Component System (ECS). The core gameplay revolved around a dynamic day-and-night cycle where players strategically organized and managed their own protests. Although it showcased promising mechanics, the project was ultimately archived; the early DOTS framework was highly unstable at the time, with frequent crashes and rapidly shifting APIs that made sustained development impractical.",
+        "tags": [
+          "Unity (C#)",
+          "DOTS",
+          "PC",
+          "RTS",
+          "Strategy"
+        ],
+        "latest": false
+      }
+    ]
+  },
+  {
+    "category": "Spatial & VR",
+    "icon": "fas fa-vr-cardboard",
+    "items": [
       {
         "href": "projects/project-snipers-ground-vr-multiplayer-sniping-game.html",
         "media": {
@@ -165,44 +248,6 @@
         "latest": false
       },
       {
-        "href": "projects/project-vr-spaceship-simulation.html",
-        "media": {
-          "type": "video",
-          "src": "Assets/ProjectsThumbnails/NewSpaceshipSimulationMode-ezgif.com-gif-maker.mp4",
-          "poster": "Assets/ProjectsPosters/NewSpaceshipSimulationMode-ezgif.com-gif-maker.webp"
-        },
-        "title": "VR Spaceship Simulation",
-        "year": "2023",
-        "desc": "VR spaceship simulation game mode where users can pilot a spaceship in a zero-gravity experience. Built as a multiplayer VR game mode for Homaysa.",
-        "tags": [
-          "Unity (C#)",
-          "VR",
-          "Voice Chat",
-          "Simulation",
-          "Sci-Fi",
-          "Multiplayer"
-        ],
-        "latest": false
-      },
-      {
-        "href": "projects/project-pwc-vr-game-mode.html",
-        "media": {
-          "type": "video",
-          "src": "Assets/ProjectsThumbnails/Homaysa5_4-UnrealEditor2025-07-1319-48-35-ezgif.com-optimize.mp4",
-          "poster": "Assets/ProjectsPosters/Homaysa5_4-UnrealEditor2025-07-1319-48-35-ezgif.com-optimize.webp"
-        },
-        "alt": "PWC VR Game mode",
-        "title": "PWC VR Game mode",
-        "year": "2025",
-        "desc": "VR personal watercraft (jet-ski) simulation game mode in Unreal Engine 5 featuring water buoyancy physics and first-person handlebars locomotion.",
-        "tags": [
-          "Unreal Engine",
-          "Simulation",
-          "VR"
-        ],
-        "latest": false
-      },
-      {
         "href": "projects/project-vr-sports-simulations.html",
         "media": {
           "type": "img",
@@ -217,28 +262,11 @@
           "VR"
         ],
         "latest": false
-      },
-      {
-        "href": "projects/project-cassini-hackathon-space-for-water.html",
-        "media": {
-          "type": "video",
-          "src": "Assets/ProjectsAssets/SataliteVisulaisation/Satatlite_Data_Thumbnail.mp4",
-          "poster": "Assets/ProjectsPosters/Satatlite_Data_Thumbnail.webp"
-        },
-        "title": "WaterSim - Satellite Data Visualization",
-        "year": "2026",
-        "desc": "Joined the 11th CASSINI Hackathon. Created a VR/Unity simulation for satellite data visualization of water floods and pollution in Den Haag.",
-        "tags": [
-          "Unity (C#)",
-          "Simulation",
-          "Hackathon"
-        ],
-        "latest": false
       }
     ]
   },
   {
-    "category": "Augmented Reality",
+    "category": "AR & Tracking",
     "icon": "fas fa-glasses",
     "items": [
       {
@@ -284,6 +312,7 @@
         },
         "title": "Augmented Reality Space Door/Portal (AR)",
         "year": "2017",
+        "role": "XR Prototyper · Unity & Apple ARKit",
         "desc": "Augmented Reality portal installation built with Unity and Apple ARKit at Gamified Labs, allowing mall visitors to step through a virtual doorway onto the Moon.",
         "tags": [
           "Unity (C#)",
@@ -301,6 +330,7 @@
         },
         "title": "Sensor-Free AR/VR Property Tour",
         "year": "2017",
+        "role": "XR Prototyper · Sensor-Free AR/VR",
         "desc": "An innovative real estate marketing app developed in 2017 that leverages ARKit for sensor-free tracking, allowing users to seamlessly transition from AR to VR with a single click.",
         "tags": [
           "AR",
@@ -319,6 +349,7 @@
         },
         "title": "AR Tracking",
         "year": "2018",
+        "role": "Creative Technologist · Real-Time AR Tracking",
         "desc": "An interactive Augmented Reality (AR) application featuring real-time human foot tracking and physics engine integration to simulate digital object interaction (football) with the user's physical body.",
         "tags": [
           "Unity (C#)",
@@ -329,8 +360,8 @@
     ]
   },
   {
-    "category": "Mobile Games",
-    "icon": "fas fa-mobile-alt",
+    "category": "Interactive & Play",
+    "icon": "fas fa-gamepad",
     "items": [
       {
         "href": "projects/project-true-horror-mobile-horrorpuzzle-game.html",
@@ -341,6 +372,7 @@
         },
         "title": "True Horror: Mobile Horror/Puzzle Game",
         "year": "2018",
+        "role": "Creator & XR Prototyper · Voice, Face-Cam & AR",
         "desc": "First-person horror and puzzle game for iOS and Android built in Unity. Set inside a haunted family home afflicted by a demonic presence, combining atmospheric tension with environmental puzzles.",
         "tags": [
           "Unity (C#)",
@@ -368,13 +400,7 @@
           "Puzzle"
         ],
         "latest": false
-      }
-    ]
-  },
-  {
-    "category": "2D Games",
-    "icon": "fas fa-gamepad",
-    "items": [
+      },
       {
         "href": "projects/project-get-rich-2d-android-ios-game.html",
         "media": {
@@ -410,37 +436,7 @@
           "Game Jam"
         ],
         "latest": false
-      }
-    ]
-  },
-  {
-    "category": "AI",
-    "icon": "fas fa-brain",
-    "items": [
-      {
-        "href": "projects/project-ai-made-game-2d-submarine-simulation.html",
-        "media": {
-          "type": "video",
-          "src": "Assets/ProjectsThumbnails/Gif Sub Game Large.mp4",
-          "poster": "Assets/ProjectsPosters/Gif Sub Game Large.webp"
-        },
-        "alt": "AI Made Game",
-        "title": "AI Made Game: 2D Submarine Simulation",
-        "year": "2026",
-        "desc": "Have you ever seen a game that is almost 100% made by AI 🤖To test the true power of LLMs, I decided to build and publish a complete web based 2D game from scratch in less than a month.",
-        "tags": [
-          "2D",
-          "Simulation",
-          "AI"
-        ],
-        "latest": false
-      }
-    ]
-  },
-  {
-    "category": "PC Games",
-    "icon": "fas fa-desktop",
-    "items": [
+      },
       {
         "href": "projects/project-herds-rts-pc-game.html",
         "media": {
@@ -469,6 +465,7 @@
         "alt": "The Savior",
         "title": "\"The\" Savior: a Game jam game",
         "year": "2024",
+        "role": "Creative Technologist · Experimental Co-Op",
         "desc": "A hero with two consciences fighting inside her—who wins, who loses? You decide. Co-op dual-controller game jam prototype where two players share triggers and thumbsticks to control one character.",
         "tags": [
           "Unity (C#)",
@@ -486,30 +483,12 @@
         },
         "title": "Blindwaves: A Game Jam Game",
         "year": "2017",
+        "role": "Creative Technologist · Echolocation Shader",
         "desc": "A 2017 Global Game Jam entry integrating Keijiro Takahashi's wave shader: play as a blind protagonist who can only see echolocation sound waves while evading enemies.",
         "tags": [
           "Unity (C#)",
           "Game Jam",
           "PC"
-        ],
-        "latest": false
-      },
-      {
-        "href": "projects/project-unity-dots-ecs-city.html",
-        "media": {
-          "type": "video",
-          "src": "Assets/ProjectsThumbnails/Day And Night In Revolt.mp4",
-          "poster": "Assets/ProjectsPosters/Day And Night In Revolt.webp"
-        },
-        "title": "Unity DOTS/ECS City",
-        "year": "2020",
-        "desc": "An experimental Real-Time Strategy (RTS) prototype developed in 2020 to explore Unity's Data-Oriented Technology Stack (DOTS) and Entity Component System (ECS). The core gameplay revolved around a dynamic day-and-night cycle where players strategically organized and managed their own protests. Although it showcased promising mechanics, the project was ultimately archived; the early DOTS framework was highly unstable at the time, with frequent crashes and rapidly shifting APIs that made sustained development impractical.",
-        "tags": [
-          "Unity (C#)",
-          "DOTS",
-          "PC",
-          "RTS",
-          "Strategy"
         ],
         "latest": false
       },
@@ -529,13 +508,7 @@
           "PC"
         ],
         "latest": false
-      }
-    ]
-  },
-  {
-    "category": "Web-Based Games",
-    "icon": "fas fa-globe",
-    "items": [
+      },
       {
         "href": "projects/project-space-fight-2d-webgl-browser-game.html",
         "media": {
@@ -552,6 +525,31 @@
           "WebGL",
           "Browser",
           "2D"
+        ],
+        "latest": false
+      }
+    ]
+  },
+  {
+    "category": "AI & Experiments",
+    "icon": "fas fa-brain",
+    "items": [
+      {
+        "href": "projects/project-ai-made-game-2d-submarine-simulation.html",
+        "media": {
+          "type": "video",
+          "src": "Assets/ProjectsThumbnails/Gif Sub Game Large.mp4",
+          "poster": "Assets/ProjectsPosters/Gif Sub Game Large.webp"
+        },
+        "alt": "AI Made Game",
+        "title": "AI Made Game: 2D Submarine Simulation",
+        "year": "2026",
+        "role": "Creative Technologist · AI-Driven Prototyping",
+        "desc": "Have you ever seen a game that is almost 100% made by AI 🤖To test the true power of LLMs, I decided to build and publish a complete web based 2D game from scratch in less than a month.",
+        "tags": [
+          "2D",
+          "Simulation",
+          "AI"
         ],
         "latest": false
       }

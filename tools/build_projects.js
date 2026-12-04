@@ -46,21 +46,23 @@ function getCleanTitle(p) {
 }
 
 function getPrimaryStack(p, tags) {
-  const tStr = tags.join(' ').toLowerCase();
-  if (tStr.includes('unreal engine') && (tStr.includes('plugin') || tStr.includes('c++'))) {
-    return 'Unreal Engine 5 (C++) · Plugin Developer';
+  if (p.role) return p.role;
+  const lowerTags = tags.map(t => t.toLowerCase());
+  const has = name => lowerTags.includes(name);
+  if (has('unreal engine') && (has('plugin') || has('c++'))) {
+    return 'Creative Technologist · UE5 C++ Spatial UI';
   }
-  if (tStr.includes('sports-tech')) return 'Lead Unity & VR Engineer · Sports Telemetry';
-  if (tStr.includes('unreal engine')) return 'Unreal Engine · Simulation';
-  if (tStr.includes('javascript')) return 'Unity (JS) · Mobile Game';
-  if (tStr.includes('dots')) return 'Unity DOTS / ECS (C#)';
-  if (tStr.includes('apple arkit') || tStr.includes('easyar') || tStr.includes('vuforia') || tStr.includes('ar')) {
-    return 'Unity (C#) · Augmented Reality';
+  if (has('sports-tech')) return 'Creative Technologist · Real-Time VR Telemetry';
+  if (has('unreal engine')) return 'XR Prototyper · Unreal Engine 5';
+  if (has('unity (javascript)')) return 'Creator · Unity Mobile Experience';
+  if (has('dots')) return 'Creative Technologist · Unity DOTS / ECS';
+  if (has('apple arkit') || has('easyar sdk') || has('vuforia sdk') || has('ar')) {
+    return 'XR Prototyper · Unity (C#) & AR';
   }
-  if (tStr.includes('vr')) return 'Lead Developer · Unity (C#) & VR';
-  if (tStr.includes('game jam')) return 'Gameplay Programmer · Unity (C#)';
-  if (tStr.includes('unity')) return 'Developer · Unity (C#)';
-  return 'Software Engineer';
+  if (has('vr')) return 'Creative Technologist · Spatial & VR';
+  if (has('game jam')) return 'Creative Technologist · Rapid Prototype';
+  if (has('unity (c#)')) return 'Creative Technologist · Unity (C#)';
+  return 'Creative Technologist · Interactive 3D';
 }
 
 function buildProjectPage(idx) {
