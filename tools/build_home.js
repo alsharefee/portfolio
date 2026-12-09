@@ -46,6 +46,7 @@ for (const group of data) {
             alt: p.alt ? fixText(p.alt) : fixText(p.title),
             src: safePath(p.media.src),
             poster: p.media.poster ? safePath(p.media.poster) : null,
+            position: p.media.position || null,
             type: p.media.type === 'video' ? 'video' : 'img',
             category: group.category,
             cat,
@@ -61,9 +62,10 @@ const featured = FEATURED.map((href, i) => {
     const p = projects.find(x => x.href === href);
     if (!p) throw new Error(`Featured project not found: ${href}`);
     const posterAttr = p.poster ? ` poster="${p.poster}"` : '';
+    const posAttr = p.position ? ` style="object-position: ${esc(p.position)}"` : '';
     const media = p.type === 'video'
-        ? `<video src="${p.src}"${posterAttr} autoplay muted loop playsinline preload="metadata" data-autoplay aria-hidden="true"></video>`
-        : `<img src="${p.src}" alt="${esc(p.alt)}" loading="lazy">`;
+        ? `<video src="${p.src}"${posterAttr}${posAttr} autoplay muted loop playsinline preload="metadata" data-autoplay aria-hidden="true"></video>`
+        : `<img src="${p.src}" alt="${esc(p.alt)}"${posAttr} loading="lazy">`;
     return `<article class="feat reveal${i ? ` d${i}` : ''}">
                     <div class="feat-media">
                         ${p.latest ? '<span class="feat-badge mono">Latest</span>\n                        ' : ''}<span class="feat-num mono">F/${pad(i + 1)}</span>
@@ -102,9 +104,10 @@ const tagChips = [...tagMap.entries()]
 // Rows
 const rows = projects.map((p, i) => {
     const posterAttr = p.poster ? ` poster="${p.poster}"` : '';
+    const posAttr = p.position ? ` style="object-position: ${esc(p.position)}"` : '';
     const thumb = p.type === 'video'
-        ? `<video data-src="${p.src}"${posterAttr} muted loop playsinline preload="none"></video>`
-        : `<img data-src="${p.src}" alt="">`;
+        ? `<video data-src="${p.src}"${posterAttr}${posAttr} muted loop playsinline preload="none"></video>`
+        : `<img data-src="${p.src}"${posAttr} alt="">`;
     const tags = p.tags.map(t =>
         `<button class="tag" type="button" data-tag="${esc(tagKey(t))}" aria-label="Filter by ${esc(t)}">${esc(t)}</button>`
     ).join('');

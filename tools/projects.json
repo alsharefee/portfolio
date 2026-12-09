@@ -7,7 +7,8 @@
         "href": "projects/project-ajax-hackathon-vr-sports-tracking.html",
         "media": {
           "type": "img",
-          "src": "Assets/ProjectsPosters/AjaxHackathonWinner.webp"
+          "src": "Assets/ProjectsPosters/AjaxHackathonWinner.webp",
+          "position": "left center"
         },
         "alt": "AFC Ajax Hackathon — Real-Time 3D Tracking & VR Simulation",
         "title": "AFC Ajax Hackathon — Real-Time 3D Tracking & VR Simulation",
